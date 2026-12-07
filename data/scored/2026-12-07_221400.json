@@ -1,0 +1,13 @@
+{
+  "scored_at": "2026-12-07T22:14:00.125371+00:00",
+  "source_file": "2026-12-07_221113.json",
+  "summary": {
+    "total_input": 24,
+    "total_llm_eliminated": 0,
+    "total_scored": 0,
+    "total_top": 0
+  },
+  "jobs": [],
+  "scored_jobs": [],
+  "eliminated_jobs": []
+}
