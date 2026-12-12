@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-12",
+  "discarded_at": "2026-12-12T01:59:53.484092+00:00",
+  "total": 8,
+  "by_reason": {
+    "jd_too_short": 8
+  },
+  "items": [
+    {
+      "id_hash": "7ba139eedcb5f12103aed191192396b11ca5c16c501ce728fb849565adc9469e",
+      "id": "7ba139eedcb5f12103aed191192396b11ca5c16c501ce728fb849565adc9469e",
+      "source": "jobscollider",
+      "title": "Product Manager (with pharma/life sciences background)",
+      "company": "Viseven",
+      "location": "",
+      "salary": null,
+      "jd_full": "Make Every Experience Matter Viseven is an AI-native Intelligent Experiences Enabler for life sciences, helping pharma and biotech organizations move from fragmented content operations to connected, compliant, and measurable omnichannel engagement with HCPs and patients. By combining proprietary…",
+      "url": "https://remotefirstjobs.com/companies/viseven/jobs/product-manager-with-pharmalife-sciences-background-898102",
+      "collected_at": "2026-12-12T01:57:31.916699+00:00",
+      "date": "Fri, 11 Dec 2026 18:46:57 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "55046e0ca49e5e696ed223c44739905b3079664eb906df5ac2a8e6c08bf97f0a",
+      "id": "55046e0ca49e5e696ed223c44739905b3079664eb906df5ac2a8e6c08bf97f0a",
+      "source": "jobscollider",
+      "title": "Sr. Product Manager - Cross Platform DB",
+      "company": "IDERA Software",
+      "location": "",
+      "salary": null,
+      "jd_full": "About the role Idera is hiring a Senior Product Manager to own product strategy for three cross-platform database brands: DB PowerStudio, Precise and Webyog. Together they serve DBAs, database developers and performance engineers who run mixed estates of Oracle, SQL Server, Db2, Sybase, PostgreSQL…",
+      "url": "https://remotefirstjobs.com/companies/idera-software/jobs/sr-product-manager-cross-platform-db-898090",
+      "collected_at": "2026-12-12T01:57:31.916714+00:00",
+      "date": "Fri, 11 Dec 2026 18:09:49 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "392f9545bd153bafc7a3bb2432917f9f1ffd9d5793b6c4618c87d35a31eab64a",
+      "id": "392f9545bd153bafc7a3bb2432917f9f1ffd9d5793b6c4618c87d35a31eab64a",
+      "source": "jobscollider",
+      "title": "Risk Program Manager",
+      "company": "Boulevard",
+      "location": "",
+      "salary": null,
+      "jd_full": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon managers…",
+      "url": "https://remotefirstjobs.com/companies/boulevard/jobs/risk-program-manager-898049",
+      "collected_at": "2026-12-12T01:57:31.916720+00:00",
+      "date": "Fri, 11 Dec 2026 17:19:33 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "37fe7d2babc6aa53b1d294a2231b4289519145235e23a3294fea0bb5cdadddbc",
+      "id": "37fe7d2babc6aa53b1d294a2231b4289519145235e23a3294fea0bb5cdadddbc",
+      "source": "jobscollider",
+      "title": "Technical Project Manager Lead",
+      "company": "Experian",
+      "location": "",
+      "salary": null,
+      "jd_full": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new…",
+      "url": "https://remotefirstjobs.com/companies/experian/jobs/technical-project-manager-lead-898010",
+      "collected_at": "2026-12-12T01:57:31.916724+00:00",
+      "date": "Fri, 11 Dec 2026 16:16:44 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "3f238f0c05b56ee60f3e6801af9b14cc8acb14c72e8c668df8670941b257f457",
+      "id": "3f238f0c05b56ee60f3e6801af9b14cc8acb14c72e8c668df8670941b257f457",
+      "source": "jobscollider",
+      "title": "Product Manager",
+      "company": "Experian",
+      "location": "",
+      "salary": null,
+      "jd_full": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new…",
+      "url": "https://remotefirstjobs.com/companies/experian/jobs/product-manager-898008",
+      "collected_at": "2026-12-12T01:57:31.916728+00:00",
+      "date": "Fri, 11 Dec 2026 16:15:38 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "b5dc4fa9a8855df6b95389a5631a4ec4d6bc3f35297483e865b407896c51225f",
+      "id": "b5dc4fa9a8855df6b95389a5631a4ec4d6bc3f35297483e865b407896c51225f",
+      "source": "jobscollider",
+      "title": "Senior Product Manager, Growth",
+      "company": "Tekmetric",
+      "location": "",
+      "salary": null,
+      "jd_full": "About Tekmetric Tekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better. Built by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to…",
+      "url": "https://remotefirstjobs.com/companies/tekmetric/jobs/senior-product-manager-growth-897994",
+      "collected_at": "2026-12-12T01:57:31.916733+00:00",
+      "date": "Fri, 11 Dec 2026 15:26:19 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "ba8c7158ba23529fd791f98fff9a2e4db361f3d8051b1ab258c92d17f6730cbc",
+      "id": "ba8c7158ba23529fd791f98fff9a2e4db361f3d8051b1ab258c92d17f6730cbc",
+      "source": "jobscollider",
+      "title": "Senior Product Manager, AI",
+      "company": "Tekmetric",
+      "location": "",
+      "salary": null,
+      "jd_full": "About Tekmetric Tekmetric is the all-in-one, cloud-based software helping auto repair shops run smarter, grow faster, and serve customers better. Built by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to…",
+      "url": "https://remotefirstjobs.com/companies/tekmetric/jobs/senior-product-manager-ai-897991",
+      "collected_at": "2026-12-12T01:57:31.916737+00:00",
+      "date": "Fri, 11 Dec 2026 15:23:37 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "620bc73cf43e9b5ca740081dc61968c428159ef4fa65fa0ac07899fe5fc48f19",
+      "id": "620bc73cf43e9b5ca740081dc61968c428159ef4fa65fa0ac07899fe5fc48f19",
+      "source": "jobscollider",
+      "title": "Senior SAP Project Manager",
+      "company": "Nagarro",
+      "location": "",
+      "salary": null,
+      "jd_full": "Company Description People create momentum. Technology changes the world. We engineer the intelligence that makes it possible. We’re Nagarro, a global AI-native engineering and transformation company. We build products and experiences that inspire, excite, and delight. Intelligence isn’t something…",
+      "url": "https://remotefirstjobs.com/companies/nagarro/jobs/senior-sap-project-manager-897969",
+      "collected_at": "2026-12-12T01:57:31.916741+00:00",
+      "date": "Fri, 11 Dec 2026 15:00:46 +0000",
+      "discard_reason": "jd_too_short"
+    }
+  ]
+}
