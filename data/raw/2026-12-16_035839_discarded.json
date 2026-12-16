@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-16",
+  "discarded_at": "2026-12-16T04:01:16.736523+00:00",
+  "total": 4,
+  "by_reason": {
+    "jd_too_short": 4
+  },
+  "items": [
+    {
+      "id_hash": "5c33f54dbf82d1e01f016a87791cc6239d5f625ffbf5a07b473b9014c4556741",
+      "id": "5c33f54dbf82d1e01f016a87791cc6239d5f625ffbf5a07b473b9014c4556741",
+      "source": "jobscollider",
+      "title": "Product Manager, Detection and Surveillance",
+      "company": "Alpaca",
+      "location": "",
+      "salary": null,
+      "jd_full": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24⁄5 trading, and more. Amongst our subsidiaries, Alpaca is a licensed financial services company, serving hundreds of financial institutions across 40…",
+      "url": "https://remotefirstjobs.com/companies/alpaca/jobs/product-manager-detection-and-surveillance-900123",
+      "collected_at": "2026-12-16T03:58:46.031557+00:00",
+      "date": "Tue, 15 Dec 2026 21:05:49 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "d63e925a10ed256222f91f52ba075c1211acdf0dfb6ffbd8f6d5442b75c6b0bd",
+      "id": "d63e925a10ed256222f91f52ba075c1211acdf0dfb6ffbd8f6d5442b75c6b0bd",
+      "source": "jobscollider",
+      "title": "Senior Product Manager - Retailer Growth Platform",
+      "company": "Instacart",
+      "location": "",
+      "salary": null,
+      "jd_full": "We’re transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless…",
+      "url": "https://remotefirstjobs.com/companies/instacart/jobs/senior-product-manager-retailer-growth-platform-900039",
+      "collected_at": "2026-12-16T03:58:46.031577+00:00",
+      "date": "Tue, 15 Dec 2026 19:07:32 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "1dc920b3ccb12b7724be73bf41ffc509e52147689b1fdf3b804dc45e0dce25d7",
+      "id": "1dc920b3ccb12b7724be73bf41ffc509e52147689b1fdf3b804dc45e0dce25d7",
+      "source": "jobscollider",
+      "title": "Data Product Manager",
+      "company": "PatientPoint®",
+      "location": "",
+      "salary": null,
+      "jd_full": "Join PatientPoint and help people make healthier decisions in and around the doctor’s office. We’re a digital health company reaching millions of patients nationwide with the right information at the right time. Here, you’ll keep growing and improving how we work, know who owns the call and act on…",
+      "url": "https://remotefirstjobs.com/companies/patientpoint/jobs/data-product-manager-900004",
+      "collected_at": "2026-12-16T03:58:46.031590+00:00",
+      "date": "Tue, 15 Dec 2026 18:26:51 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "77a541743f0001a208683133b2eee22a042b7c19768764c90d1fd88547ba3914",
+      "id": "77a541743f0001a208683133b2eee22a042b7c19768764c90d1fd88547ba3914",
+      "source": "jobscollider",
+      "title": "Sr. Program Manager",
+      "company": "Data Coach",
+      "location": "",
+      "salary": null,
+      "jd_full": "Join phData, a remote-first AI and data consultancy company with employees across the United States, Latin America, and India. We partner with industry leaders, including Anthropic, AWS, Glean, Snowflake and dbt, to build the systems enterprises need to lead the next era of business. Why phData?…",
+      "url": "https://remotefirstjobs.com/companies/phdata/jobs/sr-program-manager-900074",
+      "collected_at": "2026-12-16T03:58:46.031596+00:00",
+      "date": "Tue, 15 Dec 2026 19:42:22 +0000",
+      "discard_reason": "jd_too_short"
+    }
+  ]
+}

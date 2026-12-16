@@ -26368,5 +26368,143 @@
     "source": "greenhouse",
     "title": "Staff Product Manager, Hybrid Deployment",
     "company": "Fivetran"
+  },
+  "27f12f77019c00c5723152d34a11b698cd70df22e2d51b4fea357ae3df1da53a": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Procurement Ops Manager",
+    "company": "Instructure"
+  },
+  "b1315b204db83af74714029a7b2a6eb778fa663b4da98ccaeac4c0e377308c58": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Customer Service Operations Analyst",
+    "company": "Instructure"
+  },
+  "f1bdb8b76eb752160b5c5b678ad4c27450b7cdee25b8efc30d6079bf92944570": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Salesforce Administrator",
+    "company": "Dataiku"
+  },
+  "6070d478bcb59b5e1f1c46b45421477a72b6592978685e267f27be2e5d4319ce": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Operations Planner, Demand Planning",
+    "company": "hims &#038; hers"
+  },
+  "37c6bfb8585ffdd714e96b42956a46b421735974e3c7023ab29d95ab9a6ea6c8": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Sr. Manager, Affiliate Operations",
+    "company": "CrossFit"
+  },
+  "38d9ee584d198367ff2d6071833a59ddc3e6e0cec5d4968f413e94702ce22ca7": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Director, New Initiatives",
+    "company": "brightwheel"
+  },
+  "52cea5ac03947312d3c14b0094e2297db6a811c6ef5f2193e1d2d1a055835f6e": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Director, Product & Design",
+    "company": "CrossFit"
+  },
+  "cc8e399826ac3eb6e251b577c57227a45520e74fb4654409a54f20e76c2edffa": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Senior Technical Director",
+    "company": "Nearform"
+  },
+  "1c6303ec08a7c27f094f7766ef320f25a127451a68af584953addcc3283906b0": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Sales Operations Analyst",
+    "company": "Clipboard"
+  },
+  "9022ef467e9e7aa0d941cdca2d80ec0db1066862d05ad024e80a92c4801a0518": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Chemical Procurement Specialist",
+    "company": "Valdera"
+  },
+  "521b6fddd69aa5b54fa3b7d5ae831e975f69bb8626ab1c2f5ae21c226adf3e9c": {
+    "first_seen": "2026-12-16",
+    "source": "jobicy",
+    "title": "Sr. Revenue Operations Analyst",
+    "company": "H1"
+  },
+  "3ae6dcc477491d68c8fa0f6367a36bceb196a292ec8caf0087df3d4060ecc73d": {
+    "first_seen": "2026-12-16",
+    "source": "remoteok",
+    "title": "Senior IT Program Manager",
+    "company": "Murmuration"
+  },
+  "74cccaee29554738924ba3c1cf3fb29f013d7a4d2d6934f4f5c5123106b0ea0b": {
+    "first_seen": "2026-12-16",
+    "source": "himalayas",
+    "title": "Senior Project Manager I",
+    "company": "The Nielsen Company"
+  },
+  "8b7ec2fcffd7656126cd201c016f7cd59080aa10d2e420edc03dd98a73de0e95": {
+    "first_seen": "2026-12-16",
+    "source": "himalayas",
+    "title": "Project Manager – IT Infrastructure & Enterprise Mobility Nxcn-1420",
+    "company": "NAXCON GmbH"
+  },
+  "0626488f2f4ae65c1d33682ae86cef731c53dd4b99907ec6ff5ebef3da86f98f": {
+    "first_seen": "2026-12-16",
+    "source": "greenhouse",
+    "title": "Product Manager -FX, Bridge",
+    "company": "Stripe"
+  },
+  "3b0fd49a95705c811883686f1f0be7500a5f3c8de2f60be87b6a9880da9b84b4": {
+    "first_seen": "2026-12-16",
+    "source": "greenhouse",
+    "title": "Security GRC, Staff Program Manager",
+    "company": "Stripe"
+  },
+  "9dfcfaacf58915e98f42e5c0e80d9ab1c6ff10a6ed6d686158481dea8f06c2ae": {
+    "first_seen": "2026-12-16",
+    "source": "greenhouse",
+    "title": "Staff Product Manager, AI Custom Models",
+    "company": "GitLab"
+  },
+  "ba8b89794795a10364273f67638a0ef9bf4860ecbfa2c6cc09c96d95385cd4a8": {
+    "first_seen": "2026-12-16",
+    "source": "greenhouse",
+    "title": "Staff Product Manager, Authentication",
+    "company": "GitLab"
+  },
+  "40d0f85a7c2127c9df5845577e9e93a28468cfeaa40bc54592e52cb743522947": {
+    "first_seen": "2026-12-16",
+    "source": "greenhouse",
+    "title": "Global RFx & Questionnaires Program Manager",
+    "company": "Databricks"
+  },
+  "3810939c7f19b4e2a5bcc36f5bdf6cfe61de498274af281e6f8947e89148c7d7": {
+    "first_seen": "2026-12-16",
+    "source": "greenhouse",
+    "title": "Program Manager, Scaled Customer Education",
+    "company": "Databricks"
+  },
+  "b8523c449e6e26f2ad18a717d4fef8d9625687f71af1b3ae2bfbe6ac67ad2a77": {
+    "first_seen": "2026-12-16",
+    "source": "greenhouse",
+    "title": "Senior Technical Program Manager, Forward Deployed Engineering",
+    "company": "Databricks"
+  },
+  "e664b05e4fbea5f57ff0906b72f0abacead1c2650c26d0349bf3a9ce639a6553": {
+    "first_seen": "2026-12-16",
+    "source": "greenhouse",
+    "title": "Technical Program Manager, Data Center Spares and RMA",
+    "company": "Cloudflare"
+  },
+  "f97cf44e0cb5893b10ef1d52a84dc225f7e062c90a964c7ab461666a3e7dd8f6": {
+    "first_seen": "2026-12-16",
+    "source": "ashby",
+    "title": "Senior Product Manager - Mav",
+    "company": "Halter"
   }
 }
