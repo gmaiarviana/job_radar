@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-16",
+  "discarded_at": "2026-12-16T19:14:00.115515+00:00",
+  "total": 6,
+  "by_reason": {
+    "jd_too_short": 6
+  },
+  "items": [
+    {
+      "id_hash": "ed610742d01cd910abcf9185a867a711a42c15a1477c86d7ab428a8c3324e1a4",
+      "id": "ed610742d01cd910abcf9185a867a711a42c15a1477c86d7ab428a8c3324e1a4",
+      "source": "jobscollider",
+      "title": "Technical Project Manager",
+      "company": "Newsweek",
+      "location": "",
+      "salary": null,
+      "jd_full": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms. Headquartered in New York…",
+      "url": "https://remotefirstjobs.com/companies/newsweek/jobs/technical-project-manager-900780",
+      "collected_at": "2026-12-16T19:11:33.841071+00:00",
+      "date": "Wed, 16 Dec 2026 11:48:14 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "4fcbd2a7cee1609310b2bd5f7efe727a49af566ac14c58d07693a6fda5240ce6",
+      "id": "4fcbd2a7cee1609310b2bd5f7efe727a49af566ac14c58d07693a6fda5240ce6",
+      "source": "jobscollider",
+      "title": "Project Manager, AI & Technical Release",
+      "company": "Del Oro Consulting, Inc.",
+      "location": "",
+      "salary": null,
+      "jd_full": "Project Manager, AI & Technical Release Rate: $55-$60/hr | Remote | W2 | Ongoing Contract Del Oro Consulting, Inc. is a national consulting solutions provider with more than 20 years of experience delivering talent and technology solutions to leading global organizations. We are seeking an…",
+      "url": "https://remotefirstjobs.com/companies/del-oro-consulting-inc/jobs/project-manager-ai-technical-release-900826",
+      "collected_at": "2026-12-16T19:11:33.841086+00:00",
+      "date": "Wed, 16 Dec 2026 12:35:57 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "a92a8ef3315236b31073b3cd74598a9475f37291ece79506228c44ea0e999f98",
+      "id": "a92a8ef3315236b31073b3cd74598a9475f37291ece79506228c44ea0e999f98",
+      "source": "jobscollider",
+      "title": "Project Manager (MACD)",
+      "company": "New Era Technology",
+      "location": "",
+      "salary": null,
+      "jd_full": "Join New Era Technology, where People First is at the heart of everything we do. With a global team of over 3,000 professionals, we’re committed to creating a workplace where everyone feels valued, empowered, and inspired to grow. Our mission is to securely connect people, places, and information…",
+      "url": "https://remotefirstjobs.com/companies/new-era-technology/jobs/project-manager-macd-900693",
+      "collected_at": "2026-12-16T19:11:33.841092+00:00",
+      "date": "Wed, 16 Dec 2026 10:33:06 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "0f0b6336857b5076116c37112694a0583a5b2ef9d88900d12f6c6d1e787fb8eb",
+      "id": "0f0b6336857b5076116c37112694a0583a5b2ef9d88900d12f6c6d1e787fb8eb",
+      "source": "jobscollider",
+      "title": "Qualitative Project Manager (Remote)",
+      "company": "M3 USA",
+      "location": "",
+      "salary": null,
+      "jd_full": "Company Description About M3: A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites…",
+      "url": "https://remotefirstjobs.com/companies/m3-usa/jobs/qualitative-project-manager-remote-900613",
+      "collected_at": "2026-12-16T19:11:33.841097+00:00",
+      "date": "Wed, 16 Dec 2026 09:24:09 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "64295abac432b5ed1c82b80246a9b6b19439c7343e30b897d318cd8b2bccd9c0",
+      "id": "64295abac432b5ed1c82b80246a9b6b19439c7343e30b897d318cd8b2bccd9c0",
+      "source": "jobscollider",
+      "title": "Senior Qualitative Project Manager (Remote)",
+      "company": "M3 USA",
+      "location": "",
+      "salary": null,
+      "jd_full": "Company Description About M3: A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites…",
+      "url": "https://remotefirstjobs.com/companies/m3-usa/jobs/senior-qualitative-project-manager-remote-900610",
+      "collected_at": "2026-12-16T19:11:33.841101+00:00",
+      "date": "Wed, 16 Dec 2026 09:21:47 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "f65b789c865b8529bc7f5037d6aad9d0da32b88812acc27fd369f2d0d1cdcaf7",
+      "id": "f65b789c865b8529bc7f5037d6aad9d0da32b88812acc27fd369f2d0d1cdcaf7",
+      "source": "jobscollider",
+      "title": "Associate Principal Project Manager - Developer Services",
+      "company": "Revamp Engineering, Inc.",
+      "location": "",
+      "salary": null,
+      "jd_full": "Role Summary As an Associate Principal Project Manager on our Developer & Owner Client Services (CS) team, you will lead the full program of utility-scale solar and battery energy storage system (BESS) work for one of Revamp’s largest developer clients and help shape how the team serves every client…",
+      "url": "https://remotefirstjobs.com/companies/revamp-engineering-inc/jobs/associate-principal-project-manager-developer-services-900474",
+      "collected_at": "2026-12-16T19:11:33.841105+00:00",
+      "date": "Wed, 16 Dec 2026 07:27:39 +0000",
+      "discard_reason": "jd_too_short"
+    }
+  ]
+}
