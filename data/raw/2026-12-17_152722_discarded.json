@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-17",
+  "discarded_at": "2026-12-17T15:29:59.885024+00:00",
+  "total": 8,
+  "by_reason": {
+    "jd_too_short": 8
+  },
+  "items": [
+    {
+      "id_hash": "a400f6b4e89db6787d5761278783db3244affb9a08b64e6159ab3f67ff13bd2d",
+      "id": "a400f6b4e89db6787d5761278783db3244affb9a08b64e6159ab3f67ff13bd2d",
+      "source": "jobscollider",
+      "title": "Lead Product Manager, AI Agents.",
+      "company": "LawnStarter",
+      "location": "",
+      "salary": null,
+      "jd_full": "About LawnStarter LawnStarter is the nation’s leading on-demand marketplace for lawn care and outdoor services, with over $750M in bookings. We’re expanding beyond lawn care to become the one-stop shop for home services: three brands (LawnStarter, Lawn Love, Home Gnome), one shared platform. About…",
+      "url": "https://remotefirstjobs.com/companies/lawnstarter/jobs/lead-product-manager-ai-agents-901380",
+      "collected_at": "2026-12-17T15:27:29.340803+00:00",
+      "date": "Thu, 17 Dec 2026 05:41:39 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "b819ad00bb4c9087780f259ca8a9d894a5bf038caa028df26bf4184d53e88765",
+      "id": "b819ad00bb4c9087780f259ca8a9d894a5bf038caa028df26bf4184d53e88765",
+      "source": "jobscollider",
+      "title": "Group Product Manager, On-Prem",
+      "company": "Tailscale",
+      "location": "",
+      "salary": null,
+      "jd_full": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break…",
+      "url": "https://remotefirstjobs.com/companies/tailscale/jobs/group-product-manager-onprem-901378",
+      "collected_at": "2026-12-17T15:27:29.340820+00:00",
+      "date": "Thu, 17 Dec 2026 05:40:28 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "14ec6bd197e735bb66c33b266c548a0ae8129bd0cedcbf59283174f9ab107316",
+      "id": "14ec6bd197e735bb66c33b266c548a0ae8129bd0cedcbf59283174f9ab107316",
+      "source": "jobscollider",
+      "title": "Lead Product Manager, New Customer Experience.",
+      "company": "LawnStarter",
+      "location": "",
+      "salary": null,
+      "jd_full": "About LawnStarter LawnStarter is the nation’s leading on-demand marketplace for lawn care and outdoor services, with over $750M in bookings. We’re expanding beyond lawn care to become the one-stop shop for home services: three brands (LawnStarter, Lawn Love, Home Gnome), one shared platform. About…",
+      "url": "https://remotefirstjobs.com/companies/lawnstarter/jobs/lead-product-manager-new-customer-experience-901371",
+      "collected_at": "2026-12-17T15:27:29.340836+00:00",
+      "date": "Thu, 17 Dec 2026 05:36:31 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "46b4b479a4b79b456e59b704365530b73cef6922f17739946d1d63c40d986b5a",
+      "id": "46b4b479a4b79b456e59b704365530b73cef6922f17739946d1d63c40d986b5a",
+      "source": "jobscollider",
+      "title": "Product Manager, Rider App",
+      "company": "Lyft",
+      "location": "",
+      "salary": null,
+      "jd_full": "At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive. The Rider Android and iOS Applications are the primary way that most riders experience Lyft. It is how a rider searches for a…",
+      "url": "https://remotefirstjobs.com/companies/lyft/jobs/product-manager-rider-app-901348",
+      "collected_at": "2026-12-17T15:27:29.340845+00:00",
+      "date": "Thu, 17 Dec 2026 05:03:46 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "c35bd5c5b0f73ca975c1ddf7635c124b5333f536cbcf0e1893e134f76d1264f1",
+      "id": "c35bd5c5b0f73ca975c1ddf7635c124b5333f536cbcf0e1893e134f76d1264f1",
+      "source": "jobscollider",
+      "title": "Product Manager",
+      "company": "Afresh",
+      "location": "",
+      "salary": null,
+      "jd_full": "Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers. By leveraging proprietary AI designed for high-volatility environments, we empower partners like Albertsons, Meijer, and Wakefern to drive…",
+      "url": "https://remotefirstjobs.com/companies/afresh/jobs/product-manager-901328",
+      "collected_at": "2026-12-17T15:27:29.340849+00:00",
+      "date": "Thu, 17 Dec 2026 04:04:44 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "2b60194af2493823cf43959f9b7ceb19ea7c46483c202d4e7386d806806a19c5",
+      "id": "2b60194af2493823cf43959f9b7ceb19ea7c46483c202d4e7386d806806a19c5",
+      "source": "jobscollider",
+      "title": "Content Project Manager",
+      "company": "Keenpac",
+      "location": "",
+      "salary": null,
+      "jd_full": "Established in 2004, OLIVER is the world’s first and only specialist in designing, building, and running bespoke in-house agencies and marketing ecosystems for brands. We partner with over 300 clients in 40+ countries and counting. Our unique model drives creativity and efficiency, allowing us to…",
+      "url": "https://remotefirstjobs.com/companies/keenpac/jobs/content-project-manager-901324",
+      "collected_at": "2026-12-17T15:27:29.340854+00:00",
+      "date": "Thu, 17 Dec 2026 04:00:47 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "41dd8e322dbfb4af0ee585078cf6873bf50b3d2f4cde72674bd0fbacd75e713c",
+      "id": "41dd8e322dbfb4af0ee585078cf6873bf50b3d2f4cde72674bd0fbacd75e713c",
+      "source": "jobscollider",
+      "title": "Junior Project Manager",
+      "company": "Keenpac",
+      "location": "",
+      "salary": null,
+      "jd_full": "Established in 2004, OLIVER is the world’s first and only specialist in designing, building, and running bespoke in-house agencies and marketing ecosystems for brands. We partner with over 300 clients in 40+ countries and counting. Our unique model drives creativity and efficiency, allowing us to…",
+      "url": "https://remotefirstjobs.com/companies/keenpac/jobs/junior-project-manager-901322",
+      "collected_at": "2026-12-17T15:27:29.340857+00:00",
+      "date": "Thu, 17 Dec 2026 03:59:16 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "2c12b772a3ef558c59a71c23cbc7399d5f92ace3f4948bdcf9b995c10513d72f",
+      "id": "2c12b772a3ef558c59a71c23cbc7399d5f92ace3f4948bdcf9b995c10513d72f",
+      "source": "jobscollider",
+      "title": "World Relief Texas -Program Manager of Education Services- 2025964",
+      "company": "World Relief",
+      "location": "",
+      "salary": null,
+      "jd_full": "Are you a person of compassion? An advocate for justice? Someone who stands up for the rights of the vulnerable and speaks out for the marginalized, the exploited and the forgotten? Do you believe in our calling as Christians to welcome the least of these and love our neighbor? If you answered…",
+      "url": "https://remotefirstjobs.com/companies/world-relief/jobs/world-relief-texas-program-manager-of-education-services-2025964-901292",
+      "collected_at": "2026-12-17T15:27:29.340861+00:00",
+      "date": "Thu, 17 Dec 2026 02:38:52 +0000",
+      "discard_reason": "jd_too_short"
+    }
+  ]
+}
