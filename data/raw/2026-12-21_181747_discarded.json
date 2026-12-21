@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-21",
+  "discarded_at": "2026-12-21T18:20:13.345048+00:00",
+  "total": 2,
+  "by_reason": {
+    "jd_too_short": 2
+  },
+  "items": [
+    {
+      "id_hash": "575b069a94f6cf66099cb7eae45c8fb0e9b1f7a7ecd50293ba896cd517a6e178",
+      "id": "575b069a94f6cf66099cb7eae45c8fb0e9b1f7a7ecd50293ba896cd517a6e178",
+      "source": "jobscollider",
+      "title": "Senior Technical Program Manager (Data and AI Platforms)",
+      "company": "Symmetrio",
+      "location": "",
+      "salary": null,
+      "jd_full": "Symmetrio is recruiting a Senior Technical Program Manager (Data and AI Platforms) on behalf of our customer, a Fortune 500 enterprise operating thousands of locations across North America, serving millions of customers every day, and investing heavily in data, AI, and retail technology. This…",
+      "url": "https://remotefirstjobs.com/companies/symmetrio/jobs/senior-technical-program-manager-data-and-ai-platforms-903657",
+      "collected_at": "2026-12-21T18:17:52.903005+00:00",
+      "date": "Sun, 20 Dec 2026 18:26:32 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "3eb41b5b45d48e02fc409a5d56b3cade6457c1308d2bcfb29950d461616b006c",
+      "id": "3eb41b5b45d48e02fc409a5d56b3cade6457c1308d2bcfb29950d461616b006c",
+      "source": "jobscollider",
+      "title": "Senior Product Analyst, Growth",
+      "company": "Evolve",
+      "location": "",
+      "salary": null,
+      "jd_full": "At Evolve, we’re on a mission to make vacation rental easy for everyone. Our high-performing, customer-obsessed team runs on curiosity, communication, and accountability—working together to create exceptional experiences for our owners and guests. Whether solving big challenges, delivering…",
+      "url": "https://remotefirstjobs.com/companies/evolve/jobs/senior-product-analyst-growth-903630",
+      "collected_at": "2026-12-21T18:17:52.903022+00:00",
+      "date": "Sun, 20 Dec 2026 04:23:21 +0000",
+      "discard_reason": "jd_too_short"
+    }
+  ]
+}
