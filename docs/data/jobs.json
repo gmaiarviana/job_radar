@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-23T16:05:51.611217+00:00",
+  "generated_at": "2026-12-24T16:01:16.919574+00:00",
   "total": 0,
   "jobs": [],
   "pipeline_runs": [
-    {
-      "date": "2026-12-09",
-      "filtered_at": "2026-12-09T23:46:33.000543+00:00",
-      "total_input": 21,
-      "total_passed": 14,
-      "discarded_title": 3,
-      "discarded_blocklist": 0,
-      "discarded_location": 4,
-      "discarded_quality": 0
-    },
     {
       "date": "2026-12-11",
       "filtered_at": "2026-12-11T02:07:24.033607+00:00",
@@ -111,6 +101,16 @@
       "discarded_title": 4,
       "discarded_blocklist": 0,
       "discarded_location": 16,
+      "discarded_quality": 0
+    },
+    {
+      "date": "2026-12-24",
+      "filtered_at": "2026-12-24T16:01:14.335907+00:00",
+      "total_input": 31,
+      "total_passed": 8,
+      "discarded_title": 11,
+      "discarded_blocklist": 2,
+      "discarded_location": 10,
       "discarded_quality": 0
     }
   ]

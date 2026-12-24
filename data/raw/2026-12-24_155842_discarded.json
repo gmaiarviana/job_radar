@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-24",
+  "discarded_at": "2026-12-24T16:01:14.118833+00:00",
+  "total": 7,
+  "by_reason": {
+    "jd_too_short": 7
+  },
+  "items": [
+    {
+      "id_hash": "d9ce41353aa7d2f2b66b0d23738e62bc61399f30daf07f1d1fb5bccf8eaf0bd7",
+      "id": "d9ce41353aa7d2f2b66b0d23738e62bc61399f30daf07f1d1fb5bccf8eaf0bd7",
+      "source": "jobscollider",
+      "title": "Delivery Manager",
+      "company": "Isla Health | B Corp™",
+      "location": "",
+      "salary": null,
+      "jd_full": "Delivery Manager / Technical Programme Manager 🕙 Role details: This is a full time role for 40 contracted hours per week 💷 Salary: £42,000 - £48,000 per annum (plus commission based on performance) 🌍 Location: We are a hybrid team, based throughout the UK. We offer the flexibility to work outside of…",
+      "url": "https://remotefirstjobs.com/companies/islacare/jobs/delivery-manager-905662",
+      "collected_at": "2026-12-24T15:58:49.282266+00:00",
+      "date": "Thu, 24 Dec 2026 08:44:31 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "845103a4f598d496a7942fb6ef8883cbd3e62998552131a68db31a274d597062",
+      "id": "845103a4f598d496a7942fb6ef8883cbd3e62998552131a68db31a274d597062",
+      "source": "jobscollider",
+      "title": "Product Manager I",
+      "company": "Hunter Douglas Australia",
+      "location": "",
+      "salary": null,
+      "jd_full": "Hunter Douglas is the world’s leading manufacturer of window coverings and a major manufacturer of architectural products. We are a brand that you know and trust. With more than 100 years of innovation, we’ve defined our industry with proprietary products that deliver revolutionary style and…",
+      "url": "https://remotefirstjobs.com/companies/hunter-douglas-australia/jobs/product-manager-i-905593",
+      "collected_at": "2026-12-24T15:58:49.282271+00:00",
+      "date": "Thu, 24 Dec 2026 05:39:06 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "87830e3dbc24de2db33112c6c338a7f3e3a8f88d5a2b28e23c1b7237f7cbb044",
+      "id": "87830e3dbc24de2db33112c6c338a7f3e3a8f88d5a2b28e23c1b7237f7cbb044",
+      "source": "jobscollider",
+      "title": "Senior Construction Project Manager - Municipal / Wastewater",
+      "company": "Turner & Townsend",
+      "location": "",
+      "salary": null,
+      "jd_full": "Company Description Turner & Townsend is a global professional services company with over 22,000 people in more than 60 countries. Working with our clients across real estate, infrastructure, energy and natural resources, we transform together delivering outcomes that improve people’s lives. Working…",
+      "url": "https://remotefirstjobs.com/companies/turner-townsend/jobs/senior-construction-project-manager-municipal-wastewater-905568",
+      "collected_at": "2026-12-24T15:58:49.282277+00:00",
+      "date": "Thu, 24 Dec 2026 05:01:42 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "b288437146fadc7f0b7049d093e0e734192c5bf00b04aeb198ebb7b269915291",
+      "id": "b288437146fadc7f0b7049d093e0e734192c5bf00b04aeb198ebb7b269915291",
+      "source": "jobscollider",
+      "title": "Contract Technical Product Owner",
+      "company": "AND Digital",
+      "location": "",
+      "salary": null,
+      "jd_full": "Contract Technical Product Owner, 3 Months, Remote We help organisations navigate the future of technology, combining human expertise, emerging tech and AI to deliver better outcomes, faster. Since 2014, we’ve worked side-by-side with clients to solve complex challenges, build high-performing teams…",
+      "url": "https://remotefirstjobs.com/companies/and-digital/jobs/contract-technical-product-owner-905539",
+      "collected_at": "2026-12-24T15:58:49.282282+00:00",
+      "date": "Thu, 24 Dec 2026 04:25:51 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "4a904d3ed059332ab9c776fb8fcb0c57e49553297c3742033dbd8e3819099007",
+      "id": "4a904d3ed059332ab9c776fb8fcb0c57e49553297c3742033dbd8e3819099007",
+      "source": "jobscollider",
+      "title": "Project Manager - Frontline",
+      "company": "Duetti",
+      "location": "",
+      "salary": null,
+      "jd_full": "About Duetti Duetti is the music company that partners with independent artists, songwriters, producers, and other rights holders to buy, manage, and market their catalogs. The company provides its partners with flexible and transparent access to capital and operational support to monetize and grow…",
+      "url": "https://remotefirstjobs.com/companies/duetti/jobs/project-manager-frontline-905536",
+      "collected_at": "2026-12-24T15:58:49.282286+00:00",
+      "date": "Thu, 24 Dec 2026 04:24:23 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "1a6b2f209d97f01de7fb1a9d5c8269fe78a49bce913046317a034be9565635a6",
+      "id": "1a6b2f209d97f01de7fb1a9d5c8269fe78a49bce913046317a034be9565635a6",
+      "source": "jobscollider",
+      "title": "IT Project Manager / Business Analyst Consultant",
+      "company": "Kyverna Therapeutics",
+      "location": "",
+      "salary": null,
+      "jd_full": "Kyverna Therapeutics is a patient-centered, clinical-stage biopharmaceutical company developing cell therapies for patients suffering from autoimmune diseases. Guided by our core values, Stay True to Why, Collaborate to Accelerate, Lead with Clarity, Boldly Innovative, and Own the Outcome, we are…",
+      "url": "https://remotefirstjobs.com/companies/kyverna-therapeutics/jobs/it-project-manager-business-analyst-consultant-905498",
+      "collected_at": "2026-12-24T15:58:49.282290+00:00",
+      "date": "Thu, 24 Dec 2026 03:38:40 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "8def9b779f24081782ee4e7bd6bf862ba3153f401f5c3c537417c97fcb3fe88b",
+      "id": "8def9b779f24081782ee4e7bd6bf862ba3153f401f5c3c537417c97fcb3fe88b",
+      "source": "jobscollider",
+      "title": "Senior Project Manager, IT",
+      "company": "Talan",
+      "location": "",
+      "salary": null,
+      "jd_full": "Company Description Employees work in hybrid mode. Weekly visits to clients are required. Talan is an international group that supports its clients in their end-to-end Data & AI transformation by combining management consulting with technological expertise. With over 6,000 employees across five…",
+      "url": "https://remotefirstjobs.com/companies/talan/jobs/senior-project-manager-it-905493",
+      "collected_at": "2026-12-24T15:58:49.282294+00:00",
+      "date": "Thu, 24 Dec 2026 03:35:20 +0000",
+      "discard_reason": "jd_too_short"
+    }
+  ]
+}
