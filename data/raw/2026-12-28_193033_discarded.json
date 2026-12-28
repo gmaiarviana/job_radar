@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-28",
+  "discarded_at": "2026-12-28T19:33:07.612539+00:00",
+  "total": 6,
+  "by_reason": {
+    "jd_too_short": 6
+  },
+  "items": [
+    {
+      "id_hash": "8757c913d04eb46a920e7f17ef4538133e0075a91e4202850a43be4f3a64cb9b",
+      "id": "8757c913d04eb46a920e7f17ef4538133e0075a91e4202850a43be4f3a64cb9b",
+      "source": "jobscollider",
+      "title": "Staff Product Manager, Rips",
+      "company": "Underdog",
+      "location": "",
+      "salary": null,
+      "jd_full": "At Underdog, we make sports more fun. Our thesis is simple: build the best product for sports fans and we will win the space. Founded in 2020, we’re one of the fastest-growing sports companies ever, and there’s still so much left to do. We’ve built and scaled products across sports prediction…",
+      "url": "https://remotefirstjobs.com/companies/underdog-fantasy/jobs/staff-product-manager-rips-910343",
+      "collected_at": "2026-12-28T19:30:39.389012+00:00",
+      "date": "Mon, 28 Dec 2026 10:20:46 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "b17c80f282d79a77b25168350e912dffb1f857d4254da29e560150f9ca4fc6ee",
+      "id": "b17c80f282d79a77b25168350e912dffb1f857d4254da29e560150f9ca4fc6ee",
+      "source": "jobscollider",
+      "title": "Product Manager",
+      "company": "Secureframe",
+      "location": "",
+      "salary": null,
+      "jd_full": "At Secureframe, we are not just a company; we are at the forefront of revolutionizing cybersecurity for businesses of every size. Recognized as one of the industry’s most innovative and trusted providers, Secureframe has consistently received accolades for our advanced technology solutions and…",
+      "url": "https://remotefirstjobs.com/companies/secureframe/jobs/product-manager-910319",
+      "collected_at": "2026-12-28T19:30:39.389027+00:00",
+      "date": "Mon, 28 Dec 2026 09:55:24 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "cbe07b17385f56b15dc65ce849488af7cddbcc9d7cdcccf7e0f4d851d8ab6e8c",
+      "id": "cbe07b17385f56b15dc65ce849488af7cddbcc9d7cdcccf7e0f4d851d8ab6e8c",
+      "source": "jobscollider",
+      "title": "Principal Product Manager (m/w/d)",
+      "company": "Ralph",
+      "location": "",
+      "salary": null,
+      "jd_full": "Ralph baut das Operating System für Wohnimmobilien. Der Markt ist riesig, und er läuft noch größtenteils auf Aktenordnern, Outlook und USB-Sticks. Wir sind der erste AI Property Manager, der auf einem eigenen Operating System läuft, und betreiben Gebäude damit End-to-End. Ralph OS automatisiert…",
+      "url": "https://remotefirstjobs.com/companies/ralph/jobs/principal-product-manager-mwd-910295",
+      "collected_at": "2026-12-28T19:30:39.389033+00:00",
+      "date": "Mon, 28 Dec 2026 09:40:48 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "1ed661b417e5c9152667cae766c52812a2963995640a8ddd81bf1f1c9659f508",
+      "id": "1ed661b417e5c9152667cae766c52812a2963995640a8ddd81bf1f1c9659f508",
+      "source": "jobscollider",
+      "title": "Senior Product Manager, Growth Experimentation",
+      "company": "Zicasso",
+      "location": "",
+      "salary": null,
+      "jd_full": "Company Overview Established in 2008, Zicasso is the most-reviewed and highest-rated luxury travel company, specializing in immersive custom tours, vacations, and safaris. Our Zicasso travel specialists are the world’s top 2% of boutique tour operators and travel agents, pre-vetted and handpicked to…",
+      "url": "https://remotefirstjobs.com/companies/zicasso/jobs/senior-product-manager-growth-experimentation-910283",
+      "collected_at": "2026-12-28T19:30:39.389037+00:00",
+      "date": "Mon, 28 Dec 2026 09:35:32 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "5ffba5435d1de4dc4961ad205b4e51654c6fc7c720e66078facfd5f43b4d4624",
+      "id": "5ffba5435d1de4dc4961ad205b4e51654c6fc7c720e66078facfd5f43b4d4624",
+      "source": "jobscollider",
+      "title": "Finance Transformation Project Manager",
+      "company": "Qonto",
+      "location": "",
+      "salary": null,
+      "jd_full": "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs to succeed by delivering Europe’s leading finance workspace with banking at its core, augmented by financial tools. We are proud to be rated 4.8 on Trustpilot, based on 60,000 reviews. Our culture puts customer satisfaction at the core…",
+      "url": "https://remotefirstjobs.com/companies/qonto/jobs/finance-transformation-project-manager-910211",
+      "collected_at": "2026-12-28T19:30:39.389054+00:00",
+      "date": "Mon, 28 Dec 2026 08:57:55 +0000",
+      "discard_reason": "jd_too_short"
+    },
+    {
+      "id_hash": "3f3eee93436910c06bcc37fde1a7894a5f03aa834ce6de06e0aa90ed6a469035",
+      "id": "3f3eee93436910c06bcc37fde1a7894a5f03aa834ce6de06e0aa90ed6a469035",
+      "source": "jobscollider",
+      "title": "Product Manager",
+      "company": "PlayOn Sports",
+      "location": "",
+      "salary": null,
+      "jd_full": "PlayOn Sports processes more than 500,000 live high school sports games annually across NFHS Network, GoFan, and MaxPreps. Through Streaming Intelligence, a high-priority initiative, we use computer vision and AI to turn those streams into real-time scores, player-level statistics…",
+      "url": "https://remotefirstjobs.com/companies/playon-sports/jobs/product-manager-910203",
+      "collected_at": "2026-12-28T19:30:39.389058+00:00",
+      "date": "Mon, 28 Dec 2026 08:54:50 +0000",
+      "discard_reason": "jd_too_short"
+    }
+  ]
+}
