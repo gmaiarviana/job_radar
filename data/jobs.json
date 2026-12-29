@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:33:10.815743+00:00",
+  "generated_at": "2026-12-29T16:53:05.207635+00:00",
   "total": 0,
   "jobs": [],
   "pipeline_runs": [
@@ -111,6 +111,16 @@
       "discarded_title": 9,
       "discarded_blocklist": 2,
       "discarded_location": 24,
+      "discarded_quality": 0
+    },
+    {
+      "date": "2026-12-29",
+      "filtered_at": "2026-12-29T16:53:02.436388+00:00",
+      "total_input": 28,
+      "total_passed": 9,
+      "discarded_title": 2,
+      "discarded_blocklist": 2,
+      "discarded_location": 15,
       "discarded_quality": 0
     }
   ]
